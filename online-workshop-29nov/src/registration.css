@@ -1,0 +1,73 @@
+:root{--ink:#15132e;--violet:#6b3fd9;--amber:#ffb020;--muted:#5b5873;--border:#dedbef}
+[hidden]{display:none!important}
+.registration-card{background:#fff;border:1px solid #e7e5f0;border-radius:18px;padding:28px;box-shadow:0 16px 48px #15132e0c}
+.registration-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px;background:#15132ecc;box-sizing:border-box;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+.registration-dialog{position:relative;display:flex;flex-direction:column;box-sizing:border-box;width:min(570px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);padding:28px;overflow:hidden;box-shadow:0 24px 80px #0005}
+.registration-dialog h3{padding-right:36px}.registration-dialog #lead-form{overflow-y:auto;overscroll-behavior:contain;min-height:0;padding:6px;scrollbar-width:none;-ms-overflow-style:none}
+.registration-dialog #lead-form::-webkit-scrollbar{display:none}
+.registration-close{position:absolute;right:16px;top:14px;width:42px;height:42px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:28px/1 sans-serif;cursor:pointer}
+.registration-close:focus-visible{outline:3px solid #9e85f2;outline-offset:2px}body.no-scroll{overflow:hidden}
+.registration-card h3{font-family:'Plus Jakarta Sans',sans-serif;margin:0 0 10px;color:var(--ink);font-size:24px;line-height:1.25}
+.registration-card p{line-height:1.55}.registration-intro{color:var(--muted);margin:0 0 20px}
+.qualification-actions,.otp-actions{display:flex;gap:10px;flex-wrap:wrap}
+.reg-btn{background:var(--amber);color:var(--ink);font:inherit;font-weight:800;font-size:16px;padding:14px 20px;border:0;border-radius:10px;min-height:50px;cursor:pointer}
+.reg-btn:disabled{opacity:.55;cursor:wait}.reg-btn.secondary{background:#f5f4fa;border:1px solid var(--border)}
+.reg-btn:focus-visible,.reg-link:focus-visible,.registration-card input:focus-visible,.registration-card select:focus-visible,.registration-card textarea:focus-visible{outline:3px solid #9e85f2;outline-offset:2px}
+.reg-link{background:none;border:0;color:#5931bd;text-decoration:underline;font:inherit;cursor:pointer;padding:8px 0}
+#lead-form,.lead-fields,.lead-otp{display:grid;gap:15px;min-width:0;border:0;padding:0;margin:0}
+.registration-card label{display:grid;gap:7px;font-size:14px;font-weight:600;color:var(--ink)}
+.registration-card input,.registration-card select,.registration-card textarea{box-sizing:border-box;width:100%;border:1px solid #cfcbe0;border-radius:10px;padding:12px 14px;min-height:48px;background:#fff;color:var(--ink);font:400 16px Inter,system-ui,sans-serif}
+.registration-card textarea{min-height:86px;resize:vertical}.registration-card [aria-invalid=true]{border-color:#b3261e}
+.reg-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-err{color:#a92623;font-weight:600;margin:0 0 12px}.reg-note,.otp-status{font-size:13px;color:var(--muted);margin:0}.otp-code{font-size:28px!important;letter-spacing:.3em;text-align:center}
+
+.ty{margin:0;background:#fff;color:var(--ink);font-family:Inter,system-ui,sans-serif}
+.ty-header{background:var(--ink);padding:16px 24px}.ty-header img{display:block;width:126px;height:auto;background:#fff;border-radius:8px;padding:5px 8px}
+.ty-wrap{max-width:800px;margin:auto;padding:52px 24px 40px}
+.ty-hero{text-align:center;padding:0 0 38px}
+.ty-checkmark{width:80px;height:80px;margin:0 auto 20px}
+.ty-checkmark svg{display:block;width:100%;height:100%}.ty-checkmark circle:first-child{fill:#f5f0ff;stroke:#ddd1fa;stroke-width:2}.ty-checkmark circle:nth-child(2){fill:var(--violet)}.ty-checkmark path{fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.ty-pill{display:inline-block;background:#f3edff;color:#5931bd;border-radius:999px;padding:9px 16px;font-size:13px;font-weight:700;margin:0 0 16px}
+.ty-hero h1{font:800 clamp(30px,4.5vw,44px)/1.15 'Plus Jakarta Sans',sans-serif;letter-spacing:-.025em;margin:0 0 18px}.ty-hero h1 span{display:block}.ty-hero h1 .ty-confirmation{font-size:clamp(22px,3.4vw,32px);font-weight:700;color:var(--violet);margin-top:10px;letter-spacing:-.015em}
+.ty-sub{max-width:620px;margin:0 auto;font-size:17px;line-height:1.65;color:var(--muted)}
+.ty-date{background:var(--ink);border-radius:18px;text-align:center;padding:34px;color:#fff}
+.ty-date .ty-eyebrow{font-size:13px;font-weight:600;color:#c9c6e0;margin:0 0 8px}.ty-date h2{font:800 28px/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-.015em;margin:0 0 22px;color:#fff}
+.ty-pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.ty-pills span{display:inline-flex;align-items:center;gap:9px;border:1px solid #4b426d;border-radius:10px;padding:12px 15px;background:#211d45;font-size:14px;font-weight:600}.ty-pills svg{width:17px;height:17px;flex:none;fill:none;stroke:var(--amber);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ty-note{color:#d6d3ea;font-size:14px;line-height:1.6;margin:20px auto 24px;max-width:590px}
+.ty-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}.ty-actions a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:54px;padding:15px 24px}
+.ty-actions .reg-btn{background:var(--amber);color:var(--ink)}.ty-actions .secondary{background:transparent;border:1px solid #8c82b0;color:#fff}.ty-actions .reg-btn:hover{background:#ffc351}.ty-actions .secondary:hover{background:#2a2552}
+.ty-verification{background:#f5f4fa;border:1px solid #e7e5f0;border-radius:18px;padding:28px}.ty-footer{border-top:1px solid #e7e5f0;padding:24px;text-align:center;font-size:13px;color:var(--muted)}
+@media(max-width:600px){.registration-card{padding:22px}.reg-row{grid-template-columns:1fr}.ty-wrap{padding:32px 18px}.ty-hero{padding:0 0 28px}.ty-sub{font-size:16px}.ty-date{padding:28px 18px}.ty-date h2{font-size:26px}.ty-pills span{font-size:13px;padding:11px 12px}.ty-actions{flex-direction:column}.ty-checkmark{width:72px;height:72px}.ty-header{padding:13px 18px}}
+
+/* Popup questions shown before the registration form */
+.gate{display:grid;gap:14px;margin-top:6px}
+.gate-step{display:grid;gap:16px;justify-items:center;text-align:center}
+.gate-q{margin:0;font:700 22px/1.3 'Plus Jakarta Sans',sans-serif;color:var(--ink);text-align:center}
+.gate-options{display:flex;gap:12px;width:100%}
+.gate-card{flex:1;padding:16px 12px;border:1px solid var(--border);border-radius:12px;background:#fff;font:700 18px Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s}
+.gate-card:hover,.gate-card:focus-visible{border-color:var(--violet);background:#f3edff;box-shadow:0 0 0 1px var(--violet) inset;outline:0}
+
+/* Thank-you page: incomplete-registration state with WhatsApp confirmation */
+.ty{min-height:100vh;display:flex;flex-direction:column}
+.ty-wrap{flex:1 0 auto;width:100%;box-sizing:border-box;margin:0 auto}
+.ty-footer{margin-top:auto}
+.ty-checkmark.ty-fail circle:first-child{fill:#fdecea;stroke:#f4b4ae}
+.ty-checkmark.ty-fail circle:nth-child(2){fill:#d92d20}
+.ty-hero h1.ty-incomplete{font:700 clamp(24px,6.5vw,40px)/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-.015em;color:#b3261e;text-align:center;max-width:640px;margin:0 auto 12px}
+.ty-wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:100%;box-sizing:border-box;min-height:54px;margin-top:24px;padding:16px 14px;border:0;border-radius:10px;background:#25d366;color:#fff;font:800 clamp(11px,3.6vw,18px) Inter,system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+.ty-wa:hover{background:#1ebe5b}.ty-wa:focus-visible{outline:3px solid #9e85f2;outline-offset:2px}
+.ty-wa svg{width:22px;height:22px;flex:none;fill:#fff}
+
+/* ---- Free-event offer card (replaces the Solo / Partner pass picker) ---- */
+.free-offer{display:grid;gap:4px;padding:18px 20px;border:2px solid #6B3FD9;border-radius:14px;background:#fff}
+.free-offer-tag{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6B3FD9}
+.free-offer-price{margin:0;font:800 28px/1.2 'Plus Jakarta Sans',sans-serif;color:#15132E}
+.free-offer-price s{color:#8C8AA3;font-weight:600;font-size:22px}.free-offer-price strong{color:#15803d}
+.free-offer-note{margin:0;font-size:14px;color:#5B5873}
+
+/* ---- Registration popup: same content as the Meta popup (seat pill, step line, notes), in this page's own design ---- */
+.registration-dialog .seat-pill{align-self:flex-start;flex-shrink:0;margin:0 0 14px;padding:8px 12px;border-radius:999px;background:#2A2552;color:#E6E3F7;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.registration-dialog .reg-note{text-align:center}
+.registration-dialog .reg-btn{display:block;width:100%}
+
+.hero-note{margin:0;font-size:14px;line-height:1.5;color:#D6D3EA}
+.free-offer-price s,#register s{text-decoration-thickness:2px}
