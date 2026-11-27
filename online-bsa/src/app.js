@@ -43,7 +43,7 @@ import {
 // The lead page has its own collection: the payment page (src/app.js) keeps writing to "Payments-WSS-Mumbai".
 // A Firebase function (functions/service/bsb-lead.js) pushes every new document here to the CRM and the lead sheet.
 const LEADS_COLLECTION = "bsb-online-leads";
-const LEAD_PAGE_ID = "bsa-online-29nov2026";
+const LEAD_PAGE_ID = "bsa-online-lead-page";
 var WRITE_TIMEOUT_MS = 8e3;
 var ATTEMPTS = 2;
 function withTimeout(promise, ms = WRITE_TIMEOUT_MS) {
@@ -84,9 +84,9 @@ function backupLocally(key, data) {
 // src/thank-you.js
 var EVENT_TITLE = "Business Scale-Up Audit (BSA) \u2014 Live Online";
 var EVENT_LOCATION = "Live online on Zoom";
-var EVENT_DETAILS = "The live online Business Scale-Up Audit runs from 10:00 AM to 1:00 PM IST.";
-var EVENT_START = "20261129T043000Z";
-var EVENT_END = "20261129T073000Z";
+var EVENT_DETAILS = "The live online Business Scale-Up Audit. Your slot is confirmed by the team on WhatsApp.";
+var EVENT_START = "";
+var EVENT_END = "";
 function trackLeadOnce(id, firstName) {
   const leadId = id || "";
   if (!leadId) return;

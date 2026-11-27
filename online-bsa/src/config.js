@@ -13,7 +13,7 @@ const firebaseConfig = {
 
 // Every lead this landing page writes is tagged with this ID, and the admin
 // dashboard only loads leads carrying it. Change it per landing page / event.
-const LANDING_PAGE_ID = "bsa-online-29nov-WSS";
+const LANDING_PAGE_ID = "bsa-online-WSS";
 
 // Firestore doc (in the "settings" collection) holding this landing page's
 // runtime settings — currently the hashed coupon code(s) in its `Coupon` field.
